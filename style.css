@@ -1,0 +1,323 @@
+/* ================= GENERAL ================= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4c2c2;
+  color: #5b3e7c;
+  overflow: hidden;
+}
+
+#content {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.tab-pane {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.tab-pane.active {
+  display: flex;
+  opacity: 1;
+}
+
+/* ================= WELCOME TAB ================= */
+.welcome-tab {
+  background: url('welcome bg.png') top center no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 120px;
+}
+
+.welcome-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  text-align: center;
+  color: white;
+  text-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+.welcome-logo {
+  width: 800px;
+  margin-top: -90px;
+}
+
+/* ================= HOME TAB ================= */
+.home-tab {
+  background: url('homebg.png') center center no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  height: 100%;
+  padding-left: 60px;
+  box-sizing: border-box;
+}
+
+.home-text {
+  max-width: 700px;
+  color: #fff;
+  text-align: left;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.6);
+  line-height: 1.7;
+}
+
+.home-text h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ffdee9;
+  margin-top: 150px; /* Adjust this value to move the h1 lower */
+  margin-bottom: 50px; /* Optional: reduce bottom margin if needed */
+  text-shadow: 4px 4px 6px #00000080;
+}
+
+.home-text p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff;
+  text-shadow: 4px 4px 6px rgba(0,0,0,0.5);
+}
+
+/* ================= STREAM TAB ================= */
+.stream-tab {
+  background: url('streammmoutline.png') center center no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.stream-flex {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.stream-left {
+  width: 43%;
+  margin-top: -15px;
+  margin-left: 90px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.stream-left h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.stream-left p {
+  font-size: 1rem;
+  line-height: 1.55;
+  margin-bottom: 12px;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ================= PROMO TAB ================= */
+
+.promo-tab {
+  background: url('promotionalbg.png') center center no-repeat;
+  background-size: cover;
+  height: 100%;
+  position: relative; /* required for absolute child */
+}
+
+.promo-box {
+  position: absolute;   /* absolute to parent */
+  right: 200px;          /* distance from right edge */
+  top: 50%;             /* vertical center */
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10; /* make sure it’s above anything */
+}
+
+.promo-box:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.promo-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #d9005f;
+  text-align: center;
+  pointer-events: none; /* allows whole box click */
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .promo-box {
+    width: 70%;
+    height: 100px;
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+  .promo-text {
+    font-size: 1.1rem;
+  }
+}
+
+/* ================= MEMBERS TAB ================= */
+.members-tab {
+  background: #f4c2c2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+}
+
+.members-tab h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #5b3e7c;
+  margin-bottom: 30px;
+}
+
+/* ORGANIZATIONAL CHART */
+.org-chart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.leader-row { 
+  display: flex; 
+  justify-content: center; 
+  margin-bottom: 0; 
+}
+
+.leader-box { 
+  text-align: center; 
+  position: relative; 
+}
+
+.vertical-line { 
+  width: 3px; 
+  height: 20px; 
+  background: #5b3e7c; 
+  margin: 0 auto; 
+  pointer-events: none; 
+  z-index: 0; 
+}
+
+.members-row { 
+  display: flex; 
+  justify-content: center; 
+  gap: 25px; 
+  margin-top: 10px; 
+  width: 100%; 
+  position: relative; 
+}
+
+.members-row::before { 
+  content:""; 
+  position:absolute; 
+  width:60%; 
+  height:3px; 
+  background:#5b3e7c; 
+  top:-20px; 
+  left:50%; 
+  transform:translateX(-50%); pointer-events:none; z-index:1; }
+.member-box { text-align: center; position: relative; z-index:5; }
+.member-img { width: 170px; height: 170px; object-fit: cover; border-radius:20px; border:5px solid #a57d7d; box-shadow:0 4px 12px rgba(0,0,0,0.15); cursor:pointer; position: relative; z-index:10; }
+.role-label { margin-top:8px; font-weight:700; color:#5b3e7c; font-size:1rem; }
+
+/* ================= MODAL ================= */
+
+/* Modal container */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+  overflow-y: auto; /* allow scroll if content too tall */
+}
+
+/* Modal content box */
+.modal-content {
+  background: #ffe4ec;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #5b3e7c;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Modal image */
+.modal-content img {
+  width: 100%; /* scale image to modal width */
+  max-width: 200px; /* optional max size */
+  height: auto; /* keep aspect ratio */
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+
+/* ================= TABS ================= */
+.tabs { display:flex; justify-content:center; gap:10px; padding:15px 0; background:transparent; position:fixed; bottom:0; width:100%; z-index:10; }
+.tab-btn { background:rgba(244,194,194,0.8); color:#5b3e7c; padding:10px 18px; border-radius:12px; cursor:pointer; font-weight:600; font-size:0.95rem; min-width:80px; text-align:center; transition: all 0.3s ease; border:1px solid #000; }
+.tab-btn:hover { background:#f7a6a6; color:#fff; }
+.tab-btn.active { background:#f7a6a6; color:#fff; transform:translateY(-3px); box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .home-text h1 { font-size: 2.2rem; }
+  .welcome-logo { width:70%; max-width:300px; }
+  .tab-btn { font-size:0.85rem; padding:8px 12px; min-width:70px; }
+}
+
+@media (max-width:600px) {
+  .members-row { flex-direction: column; gap:15px; }
+  .member-img { width:140px; height:140px; }
+}

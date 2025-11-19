@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MukChi | Tabs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="content">
+
+  <!-- Welcome Tab -->
+  <section class="tab-pane welcome-tab active" data-tab="welcome">
+    <h1 class="welcome-title">Welcome to MukChi!</h1>
+    <img src="MukChi logo.png" alt="MukChi Logo" class="welcome-logo">
+  </section>
+
+  <!-- Home Tab -->
+  <section class="tab-pane home-tab" data-tab="home">
+    <div class="home-content">
+      <div class="home-text">
+        <h1>MukChi's Stream</h1>
+        <p>
+          MukChi is a combination of Mukbang (eating show) and Chikahan (casual chat), where we eat, talk, and share stories about our topic.
+        </p>
+        <p>
+          We are a close-knit group of students passionate about exploring everyday experiences and their effects on student life. In our MukChi streams, we blend food, conversation, and research to create an engaging and relatable space for our viewers. From long commutes to energy levels and study routines, we share research insights, personal stories, and plenty of laughs—all while enjoying our favorite food. It’s the perfect mix of learning, chatting, and tasty bites.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stream Tab -->
+  <section class="tab-pane stream-tab" data-tab="stream">
+    <div class="stream-flex">
+
+      <!-- LEFT SIDE – ABOUT -->
+      <div class="stream-left">
+        <h2>ABOUT</h2>
+        <p>
+          Our stream is a podcast session centered on the topic “The Impact of Daily Travel from Home to School and its Effect on the Academic Performance of APEC Schools Marikina Heights PM Shift Students.” We’ll dive into how long commutes influence students’ routines, energy levels, and overall performance in school, while also sharing our own experiences as daily commuters.
+        </p>
+        <p>
+          To keep the vibes light, comfortable, and engaging, we’ll start with a fun ice breaker and include mini games for the audience throughout the stream. And of course, we’ll have our favorite food with us—something we’ll be happily munching on as we talk—to make the conversation feel more relaxed and enjoyable for everyone.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+   <!-- Promotional Tab -->
+  <section class="tab-pane promo-tab" data-tab="promo">
+  <a class="promo-box" href="https://www.youtube.com/@mukchipodcast" target="_blank">
+    <span class="promo-text">Visit our YouTube Channel</span>
+  </a>
+</section>
+
+
+  <!-- Members Tab -->
+  <section class="tab-pane members-tab" data-tab="members">
+    <h2>Meet The Team!</h2>
+
+    <div class="org-chart">
+
+      <!-- Leader -->
+      <div class="leader-row">
+        <div class="leader-box">
+          <img src="chesca.jpeg" alt="Leader" class="member-img"
+               data-name="Franchesca Cruz" data-role="LEADER"
+               data-age="16 years old"
+               data-desc="'Guides the team with vision and determination, keeping everyone motivated while balancing fun and focus.'" />
+          <p class="role-label">Leader</p>
+        </div>
+      </div>
+
+      <!-- Vertical Line -->
+      <div class="vertical-line"></div>
+
+      <!-- Members Row -->
+      <div class="members-row">
+
+        <div class="member-box">
+          <img src="alex.jpeg" class="member-img"
+               data-name="Alexandrah Tala Pinga" data-role="RESEARCHER"
+               data-desc="'Digs deep into topics, gathering facts and insights to make every stream informative and engaging.'">
+          <p class="role-label">Researcher</p>
+        </div>
+
+        <div class="member-box">
+          <img src="gail.jpeg" class="member-img"
+               data-name="Gail Ordinario" data-role="RESEARCHER"
+               data-desc="'Explores real-life experiences and connects them to research, adding depth and perspective to discussions.'">
+          <p class="role-label">Researcher</p>
+        </div>
+
+        <div class="member-box">
+          <img src="kinn.jpeg" class="member-img"
+               data-name="Mc Queen Guevara" data-role="SCRIBE"
+               data-desc="'Captures every detail accurately, making sure nothing is missed while the team chats and eats.'">
+          <p class="role-label">Scribe</p>
+        </div>
+
+        <div class="member-box">
+          <img src="bielle.jpeg" class="member-img"
+               data-name="Gabrielle Billones" data-role="SPOKESPERSON"
+               data-desc="'Communicates the team’s ideas clearly and confidently, keeping the audience engaged and entertained.'">
+          <p class="role-label">Spokesperson</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Modal -->
+<div id="memberModal" class="modal">
+  <div class="modal-content">
+    <span class="modal-close">&times;</span>
+    <img id="modalImage" src="">
+    <h3 id="modalName"></h3>
+    <p><strong>Role:</strong> <span id="modalRole"></span></p>
+    <!-- Removed Age -->
+    <p id="modalDescription"></p>
+  </div>
+</div>
+
+<!-- Tabs -->
+<nav class="tabs" role="tablist">
+  <button class="tab-btn active" data-tab="welcome" role="tab">Welcome</button>
+  <button class="tab-btn" data-tab="home" role="tab">Home</button>
+  <button class="tab-btn" data-tab="stream" role="tab">Stream</button>
+  <button class="tab-btn" data-tab="promo" role="tab">Promotional Plans</button>
+  <button class="tab-btn" data-tab="members" role="tab">Members</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
